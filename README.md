@@ -198,7 +198,8 @@ decimos tal cual en vez de inventar usuarios.
 ## 8. Enlaces
 
 - Carpeta de documentos: https://drive.google.com/drive/folders/12DfagkFoUPYSm8upD0ESdyqVbBPIJmgG?usp=sharing
-- Video (4 min 46 s): [entrega/Video_Matri.mp4](entrega/Video_Matri.mp4)
+- Video (4 min 46 s), en Google Drive: https://drive.google.com/file/d/1UMQz5YBID1EpSh7UZCNyM-EfsT91-lci/view?usp=sharing
+- Copia del video en el repositorio: [entrega/Video_Matri.mp4](entrega/Video_Matri.mp4)
 - Informe final (PDF, normas APA 7): [entrega/Informe_final_Matri.pdf](entrega/Informe_final_Matri.pdf)
 
 El token del bot y la clave de PostgreSQL están solo en `.env`, que no se sube a GitHub.
