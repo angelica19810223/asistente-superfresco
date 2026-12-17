@@ -12,8 +12,8 @@ import sys
 
 from rag.base_vectorial import abrir_coleccion, buscar
 
-pregunta = sys.argv[1] if len(sys.argv) > 1 else "Quiero regresar un yogur que huele feo"
-palabra = sys.argv[2] if len(sys.argv) > 2 else "regresar"
+pregunta = sys.argv[1] if len(sys.argv) > 1 else "¿Cuántos estudiantes hay en la universidad pública más grande?"
+palabra = sys.argv[2] if len(sys.argv) > 2 else "pública"
 
 textos = abrir_coleccion().get()["documents"]          # todos los fragmentos guardados
 con_la_palabra = [t for t in textos if palabra.lower() in t.lower()]

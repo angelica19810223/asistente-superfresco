@@ -15,7 +15,7 @@ import ollama
 from config import MODELOS_PARA_COMPARAR
 from rag.responder import responder
 
-PREGUNTA = "Vivo en Pasto y voy a pedir un domicilio de $130.000. ¿Cuánto pago de envío?"
+PREGUNTA = "¿Cuál fue el programa con más matriculados de Unicomfacauca en 2025?"
 
 pregunta = sys.argv[1] if len(sys.argv) > 1 else PREGUNTA
 descargados = [m.model for m in ollama.list().models]

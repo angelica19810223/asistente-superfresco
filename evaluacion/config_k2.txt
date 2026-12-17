@@ -1,0 +1,1 @@
+modelo=gemma3:4b; fragmentos=2; distancia=0.5; tamano_fragmento=600

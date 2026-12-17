@@ -27,8 +27,8 @@ def similitud(a, b):
 
 
 if __name__ == "__main__":
-    frases = ["Quiero devolver una leche que salió dañada",
-              "¿Me reembolsan un producto en mal estado?",
+    frases = ["¿Cuántos estudiantes se matricularon en Popayán?",
+              "Número de matriculados en la capital del Cauca",
               "¿Cómo se preparan unas crispetas?"]
     vectores = vectorizar(frases)
     print(f"\nCada frase se convierte en un vector de {len(vectores[0])} números.")

@@ -20,13 +20,13 @@ load_dotenv()  # lee el archivo .env (si existe) y carga sus variables
 # "Cualquier persona con el enlace". Para usar la suya, cambie este enlace.
 CARPETA_DRIVE = os.getenv(
     "CARPETA_DRIVE",
-    "https://drive.google.com/drive/folders/1hPsVeoEksGDCkAozOPLGIkCxSXUZOm80")
+        "https://drive.google.com/drive/folders/12DfagkFoUPYSm8upD0ESdyqVbBPIJmgG?usp=sharing")
 
 # Dónde quedan los documentos en el computador y dónde se guarda la base vectorial
 CARPETA_DOCUMENTOS = "documentos"
-PIE_DE_PAGINA = "Documento público para clientes"   # texto que se repite en cada hoja del PDF
+PIE_DE_PAGINA = "Fuente: SNIES - texto que no aparece"   # texto que se repite en cada hoja del PDF
 CARPETA_BASE = os.getenv("CARPETA_BASE", "base_vectorial")
-COLECCION = "superfresco"  # en ChromaDB, una colección es como una tabla
+COLECCION = "matricula_cauca"  # en ChromaDB, una colección es como una tabla
 
 # Modelos de Ollama (se descargan una vez con  ollama pull <modelo>)
 MODELO_EMBEDDINGS = os.getenv("MODELO_EMBEDDINGS", "embeddinggemma")
@@ -41,9 +41,21 @@ MODELO_LLM = os.getenv("MODELO_LLM", "gemma3:4b")
 MODELOS_PARA_COMPARAR = ["llama3.2:3b", "gemma3:4b", "gemma4:12b", "gemma4:26b"]
 
 # Parámetros del RAG
-TAMANO_FRAGMENTO = 600       # caracteres máximos por fragmento
-FRAGMENTOS_A_RECUPERAR = 4   # cuántos fragmentos se le pasan al modelo
-DISTANCIA_MAXIMA = 0.62      # si el fragmento más cercano está más lejos, no hay respuesta
+TAMANO_FRAGMENTO = int(os.getenv("TAMANO_FRAGMENTO", "600"))      # caracteres máximos por fragmento
+FRAGMENTOS_A_RECUPERAR = int(os.getenv("FRAGMENTOS_A_RECUPERAR", "4"))  # cuántos fragmentos se le pasan al modelo
+DISTANCIA_MAXIMA = float(os.getenv("DISTANCIA_MAXIMA", "0.50"))  # si el fragmento más cercano está más lejos, no hay respuesta
+# (se ajusta con  python evaluacion/ajustar_distancia.py ; ver README)
 
 # Canal de Telegram
 TELEGRAM_TOKEN = os.getenv("TELEGRAM_TOKEN")
+
+# Base de datos PostgreSQL donde se guardan las conversaciones (tabla conversaciones).
+# Los datos de conexión van en .env. Si no hay conexión, el bot sigue respondiendo
+# y solo avisa en la terminal que no pudo guardar.
+PG_HOST = os.getenv("PG_HOST", "localhost")
+PG_PORT = os.getenv("PG_PORT", "5432")
+PG_BASE = os.getenv("PG_BASE", "matri")
+PG_USUARIO = os.getenv("PG_USUARIO", "postgres")
+PG_CLAVE = os.getenv("PG_CLAVE", "")
+# Texto secreto para volver anónimo el usuario de Telegram (va en .env, no se sube).
+SAL_ANONIMA = os.getenv("SAL_ANONIMA", "cambie-este-texto")
