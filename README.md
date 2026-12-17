@@ -181,8 +181,10 @@ decimos tal cual en vez de inventar usuarios.
 
 ## 7. Lo que el asistente todavía no hace bien
 
-- No suma ni compara cifras que no estén escritas en los documentos (por ejemplo,
-  el total de dos instituciones juntas): solo copia lo que encuentra.
+- A veces suma cifras que no se deben sumar: para el Cauca en 2022 sumó los dos
+  semestres (48.073 + 50.049 = 98.122) y lo presentó como el segundo semestre.
+- Se equivoca al comparar años: dijo que la matrícula aumentó "en 50 (5,0 %)" entre
+  2022 y 2025. Entre los primeros semestres pasó de 48.073 a 51.099: 3.026 más (6,3 %).
 - Las preguntas muy generales ("¿cómo va la matrícula?") traen fragmentos de varios
   años y la respuesta puede mezclarlos.
 - En los PDF la fuente se cita por página, no por sección, porque el PDF no guarda títulos.
